@@ -1,0 +1,14 @@
+{
+  "name": "fake-veribridge-gen",
+  "version": "1.0.0",
+  "description": "Fake VeriBridge Gen - Convert any URL into a verification link",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
